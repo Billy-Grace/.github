@@ -2,14 +2,14 @@
 
 ## Reporting a vulnerability
 
-Please do not open a public issue for security problems.
+Please report security issues privately, not in a public issue.
 
-Report it privately through the "Report a vulnerability" button on the
-repository's Security tab, or email sec@billygrace.com
+Email sec@billygrace.com. Send us description of the issue and steps to reproduce.
 
-We acknowledge reports within <3> business days and keep you updated
-until the issue is resolved. We credit reporters who want to be credited.
+We review every report and aim to respond within 5 business days to
+issues we assess as serious. If we confirm a vulnerability, we'll share
+an update once a fix is released.
 
 ## Supported versions
 
-Only the latest released version of each package receives security fixes.
+We release security fixes for the latest version of each package only.
